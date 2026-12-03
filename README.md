@@ -1,3 +1,11 @@
+# This fork
+
+What this fork gives, compared to the normal extension, is saving and restoring
+of per pane history files.
+
+This is solved with minor changes to `restore.sh` and `save.sh` together with an
+addition to `.bashrc`. 
+
 # Tmux Resurrect
 
 [![Build Status](https://travis-ci.org/tmux-plugins/tmux-resurrect.svg?branch=master)](https://travis-ci.org/tmux-plugins/tmux-resurrect)
